@@ -1,0 +1,17 @@
+{
+  "name": "gro-community-led-growth-ambassadors",
+  "displayName": "Turning Power Users into Community Ambassadors and Advocates (Biến người dùng tích cực thành đại sứ cộng đồng và người ủng hộ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-community-led-growth-ambassadors",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Turning Power Users into Community Ambassadors and Advocates | Biến người dùng tích cực thành đại sứ cộng đồng và người ủng hộ - Chuyển hóa nhóm người dùng thành thạo thành mạng lưới",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-community-led-growth-ambassadors (Biến người dùng tích cực thành đại sứ cộng đồng và người ủng hộ) to my current task",
+    "Validate inputs and checklist for gro-community-led-growth-ambassadors"
+  ]
+}
